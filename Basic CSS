@@ -1,0 +1,17 @@
+<!-- Use of CSS in HTML-->
+
+<html>
+    <style>
+        body{
+            background-color: yellow;
+        }
+        h1{
+            border: 2px solid powderblue;
+            background-color: blue;
+            margin: 50px;
+        }
+    </style>
+<body>
+<h1>Hello World</h1>
+</body>
+</html>
